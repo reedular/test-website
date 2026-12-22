@@ -1,0 +1,14 @@
+.nav {
+  background: var(--light-color);
+  justify-content: end;
+  padding: 20px 0px 10px;
+}
+
+.nav-space {
+  justify-content: space-between;
+}
+
+.logo {
+  width: 65px;
+  height: auto;
+}
